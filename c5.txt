@@ -1,0 +1,1 @@
+We are delaying the game again because at 9:03 AM our QA lead found 312 bugs in the tutorial alone, then realised the tutorial itself was the bug.
